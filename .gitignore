@@ -1,0 +1,3 @@
+# Keep raw plaintext catalog & XZ books local; only push encrypted .mws files.
+curated_stories.json
+books/*.json.xz
