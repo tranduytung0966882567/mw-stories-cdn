@@ -137,6 +137,51 @@
         "it": "Giallo mistery originale (Vol. 1–10 — 200 capitoli, Completa): Dal Vicolo n. 13 al Mare del Nord, Ginevra, la Città delle Lanterne Galleggianti e il Deserto del Vento Cantante, Lin Mo e i suoi alleati riuniscono i quattro simboli sotto la libreria, fermano Zheng Jing e aprono le Cinque Biblioteche del Patrimonio all’umanità!",
         "hi": "मौलिक रहस्य-रोमांच (खंड 1–10 — 200 अध्याय संपूर्ण): गली नंबर 13 की बारिश भरी रात से उत्तरी सागर, जिनेवा, फ्लोटिंग लैंटर्न सिटी और सिंगिंग विंड डेजर्ट तक का सफर पूरा कर लिन मो और उनके साथी दुकान के नीचे पांचवीं लाइब्रेरी खोलते हैं, झेंग जिंग को हराते हैं और पांचों धरोहर पुस्तकालय पूरी मानवता के लिए खोल देते हैं!"
       }
+    },
+    {
+      "id": "tiem_sua_phap_khi_so_9_1",
+      "genre": "xianxia",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4280240229,
+      "gradientEnd": 4286200462,
+      "iconName": "auto_awesome",
+      "bookAssetPath": "assets/stories/books/tiem_sua_phap_khi_so_9_1.json.xz",
+      "chapterCount": 60,
+      "primaryLang": "vi",
+      "title": {
+        "vi": "Tiệm Sửa Pháp Khí Số 9: Từ Phế Tích Đến Cửu Trùng Thiên (Tập 1–3)",
+        "en": "Relic Repair Shop No. 9: From Ruins to the Nine Heavens (Vol. 1–3)",
+        "zh": "九号法器修理铺：从废墟到九重天（第1–3卷）",
+        "ja": "九番法具修理店：廃墟から九重天へ（第1–3巻）",
+        "ko": "9번 법기 수리점: 폐허에서 구중천까지 (1–3권)",
+        "es": "Taller de Reliquias N.º 9: De las Ruinas a los Nueve Cielos (Vol. 1–3)",
+        "fr": "Atelier de Reliques n° 9 : Des Ruines aux Neuf Cieux (Tomes 1–3)",
+        "de": "Relikt-Werkstatt Nr. 9: Von Ruinen zu den Neun Himmeln (Band 1–3)",
+        "pt": "Oficina de Relíquias N.º 9: Das Ruínas aos Nove Céus (Vol. 1–3)",
+        "id": "Bengkel Pusaka No. 9: Dari Reruntuhan ke Sembilan Langit (Vol. 1–3)",
+        "tr": "9 Numaralı Yadigar Tamircisi: Harabelerden Dokuz Göğe (Cilt 1–3)",
+        "ru": "Мастерская реликвий № 9: От руин к Девяти Небесам (Том 1–3)",
+        "it": "Bottega di Reliquie N. 9: Dalle Rovine ai Nove Cieli (Vol. 1–3)",
+        "hi": "रिलिक रिपेयर शॉप नं. 9: खंडहर से नौ आकाशों तक (खंड 1–3)"
+      },
+      "author": {},
+      "summary": {
+        "vi": "Tiên Hiệp Chế Tác nguyên bản (Tập 1–3 — 60 chương): Đặt chân tới Học Viện Thiên Công tại Trung Châu, Thẩm Dạ sửa sống La Bàn Tinh Tú, phá án nội gián Ám Khí Môn, giải phong ấn Huyền Băng dung hợp Mảnh Kiếm Thứ Tư đột phá Linh Văn Thứ Bảy, đánh bại thiên tài Lâm Thanh Huyền bằng Phá Văn Tam Kiếm rồi nối mạch Chín Chiếc Đỉnh Đồng Thượng Cổ đánh lui Hắc Khí Sứ Giả Kim Đan sơ kỳ — lên đường tiến về Quỷ Khí Cốc tìm mảnh kiếm cuối cùng!",
+        "en": "Original Xianxia Crafting (Vol. 1–3 — 60 Chapters): Arriving at Heaven's Craft Academy in the Central Continent, Shen Ye revives a dead Star Compass, exposes a Shadow Artifact Sect mole, breaks thousand-year Profound Ice to fuse the Fourth Blade Fragment, defeats prodigy Lin Qingxuan with Rune-Breaking Third Strike, and channels all Nine Ancient Cauldrons to drive back a Golden Core envoy—setting out for Ghost Artifact Valley to claim the final fragment!",
+        "zh": "原创炼器仙侠（第1–3卷·60章）：踏入中州天工学院，沈夜修复星图罗盘、智破暗器门内奸、破开千年玄冰融合第四块剑身突破第七灵纹，以破纹三剑力克林清玄夺得天工魁首，更引动九鼎地火击退金丹初期黑器使者——携众友剑指鬼器谷！",
+        "ja": "オリジナル仙侠クラフト（第1–3巻・全60話）：中州の天工学院へ入った沈夜は星図羅盤を修復し、暗器門の間者を暴いて第四の剣片を融合。天才・林清玄を破って優勝すると、九鼎の地火で金丹期の使者を退け、最後の剣片が眠る鬼器谷へ旅立つ！",
+        "ko": "오리지널 선협 제작 판타지 (1–3권 — 60화): 중주 천공학원에 입학한 심야는 성도 나침반을 고치고 암기문 내통자를 적발해 네 번째 검편을 합쳐 제7영문에 오른다. 천재 임청현을 꺾고 구정의 지화로 금단기 사자를 물리친 뒤 마지막 검편을 찾아 귀기곡으로 향한다!",
+        "es": "Xianxia original de forja (Vol. 1–3 — 60 capítulos): En la Academia Celestial del Continente Central, Shen Ye repara la Brújula Estelar, descubre un espía de la Secta Sombría, une el cuarto fragmento de su espada, vence al prodigio Lin Qingxuan y rechaza a un enviado de Núcleo Dorado con los Nueve Calderos—partiendo hacia el Valle de Reliquias Fantasma.",
+        "fr": "Xianxia artisanal original (Tomes 1–3 — 60 chapitres) : À l’Académie Céleste du Continent Central, Shen Ye restaure la Boussole Stellaire, démasque un espion de la Secte des Ombres, forge le quatrième fragment, bat Lin Qingxuan et repousse un émissaire Cœur d’Or avec les Neuf Chaudrons—en route vers la Vallée des Reliques Fantômes.",
+        "de": "Originale Xianxia-Schmiedekunst (Band 1–3 — 60 Kapitel): In der Himmelswerk-Akademie repariert Shen Ye den Sternenkompass, entlarvt einen Spion, vereint das vierte Schwertfragment, besiegt Lin Qingxuan und vertreibt mit den Neun Kesseln einen Goldkern-Gesandten—auf dem Weg ins Geisterrelikt-Tal.",
+        "pt": "Xianxia original de forja (Vol. 1–3 — 60 capítulos): Na Academia Celestial do Continente Central, Shen Ye conserta a Bússola Estelar, desmascara um espião, funde o quarto fragmento da espada, vence Lin Qingxuan e repele um emissário Núcleo Dourado com os Nove Caldeirões—rumo ao Vale das Relíquias Fantasmas.",
+        "id": "Xianxia Kultivasi Orisinal (Vol. 1–3 — 60 Bab): Di Akademi Kerajinan Langit Benua Tengah, Shen Ye memperbaiki Kompas Bintang, membongkar mata-mata Sekte Bayangan, menyatukan fragmen pedang keempat, mengalahkan Lin Qingxuan, dan memukul mundur utusan Inti Emas lewat Sembilan Kuali Kuno—menuju Lembah Pusaka Hantu!",
+        "tr": "Özgün Xianxia Ustalık Destanı (Cilt 1–3 — 60 Bölüm): Gök Zanaat Akademisi’nde Yıldız Pusulası’nı onaran Shen Ye casusu yakalar, dördüncü kılıç parçasını birleştirir, dahi Lin Qingxuan’ı yenip Dokuz Antik Kazan’la Altın Çekirdek elçisini püskürtür—ve son parça için Hayalet Yadigar Vadisi’ne doğru yola çıkar!",
+        "ru": "Оригинальное сянься (Том 1–3 — 60 глав): В Академии Небесного Ремесла Шэнь Е чинит Звёздный Компас, разоблачает шпиона, соединяет четвёртый фрагмент клинка, побеждает гения Линь Цинсюаня и с помощью Девяти Древних Котлов отражает посланника Золотого Ядра — отправляясь в Долину Призрачных Артефактов!",
+        "it": "Xianxia originale di forgiatura (Vol. 1–3 — 60 capitoli): All’Accademia del Mestiere Celeste Shen Ye ripara la Bussola Stellare, smaschera una spia, fonde il quarto frammento, sconfigge Lin Qingxuan e respinge un inviato Nucleo d’Oro con i Nove Calderoni—partendo verso la Valle delle Reliquie Fantasma!",
+        "hi": "मौलिक शियानशिया कल्पना (खंड 1–3 — 60 अध्याय): हेवन्स क्राफ्ट अकादमी में शेन ये स्टार कंपास सुधारता है, जासूस पकड़ता है, चौथा तलवार अंश जोड़कर लिन चिंगशुआन को हराता है और नौ प्राचीन कड़ाहियों से गोल्डन कोर दूत को खदेड़कर अंतिम अंश के लिए घोस्ट रिलिक वैली की ओर बढ़ता है!"
+      }
     }
   ]
 }
