@@ -1,1 +1,142 @@
-
+{
+  "stories": [
+    {
+      "id": "xuyen_khong_1",
+      "genre": "transmigration",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4290321436,
+      "gradientEnd": 4280166715,
+      "iconName": "flare",
+      "bookAssetPath": "assets/stories/books/xuyen_khong_1.json.xz",
+      "chapterCount": 200,
+      "primaryLang": "vi",
+      "title": {
+        "vi": "Kỹ Sư Xuyên Về Cổ Đại: Hỏa Khí Trấn Biên Cương (Phần 1)",
+        "en": "The Frontier Engineer: Firepower Across Time (Part 1)"
+      },
+      "author": {
+        "vi": "Mặc Vũ",
+        "en": "Mac Vu"
+      },
+      "summary": {
+        "vi": "Đại trường thiên Xuyên Không – Khoa Học Công Nghiệp (Trọn bộ Phần 1 — 200 chương): Kỹ sư hóa–cơ khí 28 tuổi Trần Minh Khôi xuyên vào thân xác thứ tử bị đày ra ải Bắc Sơn đổ nát. Không hệ thống, không tiên pháp — suốt 25 năm từ lò than cốc, thuốc nổ không khói, chiến hạm thép, máy bay Thiên Ưng, tàu ngầm Hải Long, vắc-xin đậu bò, Bắc Cực Phá Băng Hạm, Điện Xoay Chiều Ba Pha, tiêm kích Kim Ưng Phản Lực, Đèn Bán Dẫn Transistor, Máy Tính Điện Tử Đại Việt Tính Cơ, vượt Siêu Bão Từ Mặt Trời, Căn Cứ Địa Nhiệt Biển Sâu, Vi Mạch IC cho tới phóng siêu tên lửa Cửu Long in dấu chân đầu tiên lên Mặt Trăng và mở cánh cửa Phần 2: Chinh Phục Hệ Mặt Trời!",
+        "en": "Complete Industrial Transmigration Epic (Part 1 — 200 Chapters): 28-year-old chemical and mechanical engineer Tran Minh Khoi transmigrates into a banished Marquis’s son at crumbling North Mountain Pass. Armed with no magic—rising across twenty-five years from coke furnaces, ironclads, Sky Falcon fighters, Sea Dragon submarines, cowpox vaccines, Polar Star Icebreaker, Three-Phase AC, Golden Falcon Jets, Transistors, Great Viet Calculator, Carrington Solar Superstorm defense, Deep-Sea Geothermal Power, and IC microchips all the way to Nine Dragons lunar rockets, Humanity’s First Footprints on the Moon, and the gateway to Part 2!"
+      }
+    },
+    {
+      "id": "vo_dao_hai_van_nam_1",
+      "genre": "wuxia",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4279179050,
+      "gradientEnd": 4278355143,
+      "iconName": "auto_awesome",
+      "bookAssetPath": "assets/stories/books/vo_dao_hai_van_nam_1.json.xz",
+      "chapterCount": 200,
+      "primaryLang": "vi",
+      "title": {
+        "vi": "Võ Đạo: Giấc Mơ Hai Vạn Năm Sau (Phần 1)",
+        "en": "Martial Path: Dreaming Twenty Thousand Years Ahead (Part 1)"
+      },
+      "author": {
+        "vi": "Lâm Phong",
+        "en": "Lam Phong"
+      },
+      "summary": {
+        "vi": "Đại trường thiên Võ Đạo Đô Thị – Mạt Thế Tương Lai (Trọn bộ Phần 1 — 200 chương): Học sinh lớp 12 Trần Hạo với chỉ số khí huyết 0.82 vô tình bị tia sét từ vết nứt không gian đánh sượt qua, từ đó mỗi khi ngủ sâu đều giáng lâm vào Trái Đất đổ nát 20.000 năm sau. Suốt ba năm quật khởi từ Hải Thành, Kinh Đô, Lôi Trì Cổ Đế, Tháp Tinh Thần Thái Bình Dương, Nam Cực, Cửu Biên Số 1 tới Tiền Đồn Hắc Dực Số 9 và Vành Đai Mặt Trăng, Trần Hạo lĩnh ngộ Hư Không Lôi Đạo Quyết, đột phá Cửu Phẩm Viên Mãn Bán Bộ Võ Thần (9.99), chém chết Hắc Dực Thân Vương, đánh bại Hạm Đội Chủ Lực Đế Tộc, xóa bỏ vĩnh viễn dòng thời gian tận thế 20.000 năm sau, lập Liên Bang Địa Cầu Thống Nhất và dẫn đầu Hạm Đội Viễn Chinh 40 chiến hạm vươn ra Ngân Hà mở cánh cửa Phần 2!",
+        "en": "Complete Urban Martial Arts & Post-Apocalyptic Future Epic (Part 1 — 200 Chapters): High school senior Tran Hao, stuck at 0.82 vitality, is grazed by spatial-rift lightning—sending his consciousness into ruined Earth 20,000 years in the future every time he sleeps. Rising across three fiery years from Haicheng, the Capital, Ancient Emperor Thunder Pool, Pacific Spirit Tower, Antarctica, Nine-Border Sector 1, Black-Wing Outpost Nine, and the Lunar Belt, Tran Hao masters the Void-Thunder Dao Art, ascends to Consummate Ninth-Grade Half-Step War God (9.99), slays Imperial Prince Hac Hoang, shatters the Imperial Main Armada, permanently rewrites the apocalyptic timeline 20,000 years ahead, unites Earth, and leads a forty-warship Expeditionary Fleet into the Milky Way—opening the gateway to Part 2!"
+      }
+    },
+    {
+      "id": "thanh_pho_day_mariana_1",
+      "genre": "sci_fi",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4279137424,
+      "gradientEnd": 4278719526,
+      "iconName": "explore",
+      "bookAssetPath": "assets/stories/books/thanh_pho_day_mariana_1.json.xz",
+      "chapterCount": 220,
+      "primaryLang": "vi",
+      "title": {
+        "vi": "Thành Phố Đáy Rãnh Mariana: Nhịp Đập 11.000 Mét (Tập 1–11)",
+        "en": "Abyssal City: The Pulse at 11,000 Meters (Vol. 1–11)",
+        "zh": "马里亚纳海沟之城：万一千米深处的脉动（第1–11卷）",
+        "ja": "マリアナ海溝都市：水深11,000メートルの鼓動（第1–11巻）",
+        "ko": "마리아나 해구 도시: 수심 11,000미터의 맥박 (1–11권)",
+        "es": "Ciudad Abisal: El Pulso a 11.000 Metros (Vol. 1–11)",
+        "fr": "Cité Abyssale : Le Pouls à 11 000 Mètres (Tomes 1–11)",
+        "de": "Stadt im Marianengraben: Der Puls in 11.000 Metern Tiefe (Band 1–11)",
+        "pt": "Cidade Abissal: O Pulso a 11.000 Metros (Vol. 1–11)",
+        "id": "Kota Palung Mariana: Denyut di Kedalaman 11.000 Meter (Vol. 1–11)",
+        "tr": "Mariana Çukuru Şehri: 11.000 Metredeki Nabız (Cilt 1–11)",
+        "ru": "Город Марианской впадины: Пульс на глубине 11 000 метров (Том 1–11)",
+        "it": "Città Abissale: Il Battito a 11.000 Metri (Vol. 1–11)",
+        "hi": "मारियाना गर्त का शहर: 11,000 मीटर की गहराई में धड़कन (खंड 1–11)"
+      },
+      "author": {},
+      "summary": {
+        "vi": "Khoa Huyễn Sinh Tồn nguyên bản (Tập 1–11 — 220 chương): Từ độ sâu 11.000m dưới đáy Rãnh Mariana qua Mặt Trăng, Sao Hỏa và Europa tới tận hệ sao Tau Ceti cách 12 năm ánh sáng, Trần Kiên cùng phi hành đoàn Thiên Hà Chi Chu gặp gỡ Người Dệt Sóng dưới đáy biển Thalassa, chinh phục Lò Rèn Trung Tâm dựng chiếc ô năng lượng cứu cả hành tinh và mở Cổng Lượng Tử liên sao — ngay khi tín hiệu cầu cứu khẩn cấp vang lên từ hệ sao Epsilon Eridani!",
+        "en": "Original Deep-Sea Survival Sci-Fi (Vol. 1–11 — 220 Chapters): From 11,000m in the Mariana Trench across the Moon, Mars, and Europa to the Tau Ceti system 12 light-years away, Tran Kien and the crew of Star Ark meet the Tideweavers beneath Thalassa's sea, rewrite the Harvesters' Core Forge into a planetary solar shield, and open an instant quantum bridge—just as a desperate distress beacon flashes from Epsilon Eridani!",
+        "zh": "原创深海科幻生存（第1–11卷·220章）：从万米马里亚纳海沟经月球、火星与木卫二飞越12光年抵达天仓五，陈坚与天河之舟团队在塔拉萨深海会见织潮者，改写收割者核心熔炉为行星护盾并开启量子门——就在此时，波江座ε星传来紧急求救信号！",
+        "ja": "オリジナル深海サバイバルSF（第1–11巻・全220話）：水深11,000mから太陽系を越え12光年先のタウ・セティへ到達したチャン・キエン達は、深海の民「波織り人」と出会い、収穫者の中枢炉を太陽遮蔽盾へと書き換えて量子門を開く。その直後、エリダヌス座イプシロンから救難信号が届く！",
+        "ko": "오리지널 심해 생존 SF (1–11권 — 220화): 수심 11,000m에서 태양계를 넘어 12광년 떨어진 타우 세티에 도달한 쩐끼엔과 천하의 방주 승무원들은 탈라사 심해의 파도직조자들을 만나 수확자 핵심 용광로를 행성 방패로 바꾸고 양자 다리를 연다—그 순간 에리다누스자리 엡실론에서 긴급 구조 신호가 울린다!",
+        "es": "Ciencia ficción original (Vol. 1–11 — 220 capítulos): Desde los 11.000 m de las Marianas hasta el sistema Tau Ceti a 12 años luz, Tran Kien y la tripulación del Arca Estelar hallan a los Tejedores de Mareas bajo Thalassa, convierten la Forja Central en un escudo solar y abren el puente cuántico—justo cuando llega un SOS desde Épsilon Eridani.",
+        "fr": "Science-fiction originale (Tomes 1–11 — 220 chapitres) : Des abysses des Mariannes jusqu’au système Tau Ceti à 12 années-lumière, Tran Kien et l’équipage de l’Arche Stellaire rencontrent les Tisseurs de Marées sous Thalassa, transforment la Forge Centrale en bouclier solaire et ouvrent le pont quantique—alors qu’un SOS retentit d’Epsilon Eridani.",
+        "de": "Originale Tiefsee-Sci-Fi (Band 1–11 — 220 Kapitel): Von 11.000 m im Marianengraben bis ins 12 Lichtjahre entfernte Tau-Ceti-System treffen Tran Kien und die Crew der Sternenarche unter Thalassas Meer auf die Gezeitenweber, formen die Kernschmiede zum Sonnenschild und öffnen die Quantenbrücke—als ein Notruf aus Epsilon Eridani eintrifft.",
+        "pt": "Ficção científica original (Vol. 1–11 — 220 capítulos): Dos 11.000 m das Marianas até Tau Ceti a 12 anos-luz, Tran Kien e a tripulação da Arca Estelar encontram os Tecelões de Marés sob Thalassa, transformam a Forja Central em escudo solar e abrem a ponte quântica—enquanto surge um pedido de socorro de Épsilon Eridani.",
+        "id": "Fiksi Ilmiah Orisinal (Vol. 1–11 — 220 Bab): Dari 11.000 m Palung Mariana hingga sistem Tau Ceti sejauh 12 tahun cahaya, Tran Kien dan kru Star Ark bertemu Penenun Ombak di dasar laut Thalassa, mengubah Tungku Inti menjadi perisai surya dan membuka jembatan kuantum—saat sinyal darurat berkedip dari Epsilon Eridani!",
+        "tr": "Özgün Bilim Kurgu (Cilt 1–11 — 220 Bölüm): Mariana Çukuru’ndan 12 ışık yılı ötedeki Tau Ceti’ye ulaşan Tran Kien ve Star Ark ekibi, Thalassa denizinin altında Dalga Dokuyucularla buluşup Merkez Ocak’ı güneş kalkanına dönüştürür ve kuantum köprüsünü açar—tam o anda Epsilon Eridani’den acil yardım çağrısı gelir!",
+        "ru": "Оригинальная фантастика (Том 1–11 — 220 глав): От глубины 11 000 м Марианской впадины до системы Тау Кита в 12 световых годах Чан Киен и экипаж «Звёздного ковчега» встречают Ткачей Волн под океаном Талассы, превращают Главную Кузницу в солнечный щит и открывают квантовый мост — когда приходит SOS от Эпсилона Эридана!",
+        "it": "Fantascienza originale (Vol. 1–11 — 220 capitoli): Dagli 11.000 m delle Marianne fino a Tau Ceti a 12 anni luce, Tran Kien e l’equipaggio di Star Ark incontrano i Tessitori d’Onde sotto Thalassa, trasformano la Forgia Centrale in uno scudo solare e aprono il ponte quantistico—mentre giunge un SOS da Epsilon Eridani!",
+        "hi": "मौलिक साइंस-फिक्शन (खंड 1–11 — 220 अध्याय): 11,000 मीटर गहरे मारियाना गर्त से 12 प्रकाश-वर्ष दूर ताऊ सेटी तक, ट्रान कीएन और स्टार आर्क की टीम थैलासा के समुद्र में टाइडवीवर्स से मिलती है, कोर फोर्ज को सौर ढाल में बदलती है और क्वांटम पुल खोलती है—तभी एप्सिलॉन एरिदानी से संकट संदेश गूंज उठता है!"
+      }
+    },
+    {
+      "id": "hieu_sach_khong_gio_dong_cua_1",
+      "genre": "mystery",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4281213537,
+      "gradientEnd": 4284366246,
+      "iconName": "auto_stories",
+      "bookAssetPath": "assets/stories/books/hieu_sach_khong_gio_dong_cua_1.json.xz",
+      "chapterCount": 20,
+      "primaryLang": "vi",
+      "title": {
+        "vi": "Hiệu Sách Không Có Giờ Đóng Cửa: Hồ Sơ Đêm Mưa (Tập 1)",
+        "en": "The Bookshop That Never Closes: The Rainy Night Files (Vol. 1)",
+        "zh": "永不打烊的书店：雨夜档案（第1卷）",
+        "ja": "閉まらない古書店：雨夜の事件簿（第1巻）",
+        "ko": "닫히지 않는 서점: 비 오는 밤의 파일 (1권)",
+        "es": "La Librería Que Nunca Cierra: Los Archivos de la Noche Lluviosa (Vol. 1)",
+        "fr": "La Librairie Qui Ne Ferme Jamais : Les Dossiers de la Nuit Pluvieuse (Tome 1)",
+        "de": "Die Buchhandlung, die niemals schließt: Die Regennacht-Akten (Band 1)",
+        "pt": "A Livraria Que Nunca Fecha: Os Arquivos da Noite Chuvosa (Vol. 1)",
+        "id": "Toko Buku yang Tak Pernah Tutup: Berkas Malam Hujan (Vol. 1)",
+        "tr": "Hiç Kapanmayan Kitapçı: Yağmurlu Gece Dosyaları (Cilt 1)",
+        "ru": "Книжная лавка, которая не закрывается: Досье дождливой ночи (Том 1)",
+        "it": "La Libreria Che Non Chiude Mai: I File della Notte di Pioggia (Vol. 1)",
+        "hi": "कभी न बंद होने वाली किताबों की दुकान: बारिश की रात की फाइलें (खंड 1)"
+      },
+      "author": {},
+      "summary": {
+        "vi": "Trinh Thám Huyền Bí nguyên bản (Tập 1 — 20 chương): Tại con hẻm số 13 phố cảng Vân Cảng, chủ hiệu sách cổ Lâm Mặc cùng nữ thanh tra Hạ Băng và chuyên viên pháp y Chu Khải giải mã vụ án phòng kín 404, bóc tách bản đồ mực từ tính giấu trong gáy sách để khám phá Thư Viện Ngầm Cảng Cũ và vạch mặt Người Chỉnh Giờ của Hội Đồng Không Kim — ngay khi tấm vé tàu 0 giờ đi Thành Phố Sương Trắng bất ngờ trượt qua khe cửa hiệu sách!",
+        "en": "Original Mystery Thriller (Vol. 1 — 20 Chapters): In Alley 13 of fogbound Van Cang, antique bookshop owner Lam Mac teams up with Inspector Ha Bang and forensic tech Chu Khai to crack the Room 404 locked-room murder, uncover a magnetic-ink map hidden in a book spine, raid the Old Harbor Subterranean Library, and unmask the Timekeeper of the Handless Council—just as a midnight train ticket to White Mist City slides beneath his door!",
+        "zh": "原创悬疑推理（第1卷·20章）：在雾港云港的十三号巷，古书店主林默联手重案督察夏冰与法医技师周凯破解404密室奇案，从书脊夹层揭开磁性朱砂地图，闯入旧港地下图书馆揭露无针议会调时人——就在此时，一张零点开往白雾城的车票悄然滑入门缝！",
+        "ja": "オリジナル本格ミステリー（第1巻・全20話）：霧の港町・雲港の路地裏で24時間開く古書店の店主ラム・マックは、刑事ハ・バン、鑑識チュー・カイと共に404号室の密室殺人を解き明かし、背表紙に隠された磁性地図から旧港地下図書館へ潜入。針なき評議会の黒幕を追い詰めた夜、白霧市行きの深夜切符が扉の下から届く！",
+        "ko": "오리지널 미스터리 추리 (1권 — 20화): 안개 낀 항구 도시 운항 13번 골목의 고서점 주인 람막은 형사 하방, 감식관 주개와 함께 404호 밀실 살인을 풀고 책등 속 자성 지도를 따라 지하 도서관으로 들어가 바늘 없는 의회의 시계공을 폭로한다—그날 밤 백무시행 자정 열차표가 문틈으로 미끄러져 들어온다!",
+        "es": "Misterio original (Vol. 1 — 20 capítulos): En el callejón 13 del puerto brumoso de Van Cang, el librero Lam Mac se une a la inspectora Ha Bang y al técnico Chu Khai para resolver el crimen en habitación cerrada 404, descubrir un mapa oculto en un lomo antiguo y desenmascarar al Relojero del Consejo Sin Agujas—justo cuando un boleto de medianoche a Ciudad Niebla Blanca se desliza bajo su puerta.",
+        "fr": "Polar mystère original (Tome 1 — 20 chapitres) : Dans la ruelle 13 du port brumeux de Van Cang, le libraire Lam Mac s’allie à l’inspectrice Ha Bang et à Chu Khai pour résoudre le meurtre en chambre close 404, explorer la Bibliothèque Souterraine et démasquer l’Horloger du Conseil Sans Aiguilles—au moment où un billet de train de minuit glisse sous sa porte.",
+        "de": "Originaler Mystery-Krimi (Band 1 — 20 Kapitel): In der nebligen Hafenstadt Van Cang löst Buchhändler Lam Mac mit Inspektorin Ha Bang und Forensiker Chu Khai den Mord im verschlossenen Zimmer 404, entdeckt eine verborgene Karte im Buchrücken und entlarvt den Zeitsteller—als ein Mitternachtsticket nach Weißnebelstadt unter seiner Tür durchrutscht.",
+        "pt": "Mistério original (Vol. 1 — 20 capítulos): No beco 13 da portuária Van Cang, o livreiro Lam Mac junta-se à inspetora Ha Bang e ao técnico Chu Khai para desvendar o crime de quarto fechado 404, revelar um mapa oculto na lombada de um livro e desmascarar o Relojoeiro—quando um bilhete de trem da meia-noite desliza sob sua porta.",
+        "id": "Misteri Detektif Orisinal (Vol. 1 — 20 Bab): Di Gang 13 kota pelabuhan berkabut Van Cang, pemilik toko buku antik Lam Mac bersama Inspektur Ha Bang dan Chu Khai memecahkan pembunuhan ruang terkunci 404, mengungkap peta tinta magnetik di punggung buku, dan membongkar Penjaga Waktu—saat tiket kereta tengah malam menyelip di bawah pintunya!",
+        "tr": "Özgün Gizem ve Polisiye (Cilt 1 — 20 Bölüm): Sisli liman kenti Van Cang’da sahaf Lam Mac, Müfettiş Ha Bang ve uzman Chu Khai ile 404 numaralı kilitli oda cinayetini çözer, kitap sırtında gizli haritayı bulup Akrepsiz Konsey’in Zaman Ayarlayıcısı’nı ortaya çıkarır—tam o gece kapı altından gece yarısı tren bileti uzatılır!",
+        "ru": "Оригинальный детектив (Том 1 — 20 глав): В туманном порту Ванканг букинист Лам Мак вместе с инспектором Ха Банг и криминалистом Чу Кхаем раскрывает убийство в запертой комнате 404, находит скрытую в корешке карту Подземной библиотеки и разоблачает Часовщика — когда под дверь скользит билет на полуночный поезд!",
+        "it": "Giallo mistery originale (Vol. 1 — 20 capitoli): Nel vicolo 13 della nebbiosa Van Cang, il libraio Lam Mac affianca l’ispettrice Ha Bang e Chu Khai per risolvere il delitto della stanza chiusa 404, svelare una mappa nascosta nel dorso di un libro e smascherare il Regolatore del Tempo—mentre un biglietto del treno di mezzanotte scivola sotto la porta!",
+        "hi": "मौलिक रहस्य-रोमांच (खंड 1 — 20 अध्याय): कोहरे से ढके वान कांग के गली 13 में, पुरानी किताबों के मालिक लाम माक, इंस्पेक्टर हा बैंग और फॉरेंसिक विशेषज्ञ चू खाई के साथ कमरा 404 की बंद-कमरे की हत्या सुलझाते हैं, भूमिगत पुस्तकालय का रहस्य खोलते हैं और टाइमकीपर को बेनकाब करते हैं—तभी दरवाज़े के नीचे से आधी रात की ट्रेन का टिकट सरक आता है!"
+      }
+    }
+  ]
+}
