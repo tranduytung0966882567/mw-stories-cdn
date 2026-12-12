@@ -227,6 +227,51 @@
         "it": "Fantasy celeste originale (10 volumi — 200 capitoli, completa): Riunendo le Sette Mappe e i Tre Sigilli sull’Isola Corona, Lucian, Aria e i loro compagni sigillano per sempre il Divoratore del Vuoto, riportano il sole sui due cieli e salpano verso nuovi orizzonti!",
         "hi": "मौलिक स्काई-फैंटेसी एडवेंचर (संपूर्ण 10 खंड — 200 अध्याय): क्राउन आइलैंड पर सातों आदिम मानचित्रों और तीनों प्राचीन मुहरों को मिलाकर लूसियन, एरिया और उनके साथी वॉइड-डिवोरर को सदैव के लिए बंद कर देते हैं, दोनों आकाशों में सूर्योदय लाते हैं और नए क्षितिज की ओर पाल खोलते हैं!"
       }
+    },
+    {
+      "id": "tiem_hoa_duoi_tan_mua_1",
+      "genre": "romance",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4287106639,
+      "gradientEnd": 4292352864,
+      "iconName": "local_florist",
+      "bookAssetPath": "assets/stories/books/tiem_hoa_duoi_tan_mua_1.json.xz",
+      "chapterCount": 200,
+      "primaryLang": "vi",
+      "title": {
+        "vi": "Tiệm Hoa Dưới Tán Mưa: Hẹn Ước Mùa Hoa Đỗ Quyên (Tập 1–10 — Hoàn Thành)",
+        "en": "The Flower Shop Beneath the Rain: Promise of the Azalea Season (Vol. 1–10 — Complete)",
+        "zh": "雨檐花店：杜鹃花季的约定（全10卷·完结）",
+        "ja": "雨宿りの花屋：ツツジ咲く季節の約束（全10巻・完結）",
+        "ko": "빗속의 꽃집: 철쭉 피는 계절의 약속 (전 10권 완결)",
+        "es": "La Floristería Bajo la Lluvia: Promesa de la Temporada de Azaleas (Vol. 1–10 — Completa)",
+        "fr": "La Boutique de Fleurs Sous la Pluie : Promesse des Azalées (Tomes 1–10 — Complète)",
+        "de": "Der Blumenladen im Regen: Versprechen der Azaleenzeit (Band 1–10 — Abgeschlossen)",
+        "pt": "A Floricultura Sob a Chuva: Promessa da Estação das Azaleias (Vol. 1–10 — Completa)",
+        "id": "Toko Bunga di Bawah Hujan: Janji Musim Azalea (Vol. 1–10 — Tamat)",
+        "tr": "Yağmur Altındaki Çiçekçi: Açelya Mevsimi Sözü (Cilt 1–10 — Tamamlandı)",
+        "ru": "Цветочная Лавка Под Дождём: Обещание Сезона Азалий (Том 1–10 — Завершено)",
+        "it": "Il Negozio di Fiori Sotto la Pioggia: Promessa delle Azalee (Vol. 1–10 — Completa)",
+        "hi": "बारिश के नीचे फूलों की दुकान: अज़ेलिया मौसम का वादा (संपूर्ण 10 खंड)"
+      },
+      "author": {},
+      "summary": {
+        "vi": "Ngôn Tình Lãng Mạn & Chữa Lành nguyên bản (Trọn Bộ 10 Tập — 200 chương, Hoàn Thành): Từ chiếc ô xanh và cánh hoa đỗ quyên trắng trong cơn mưa bảy năm trước, kiến trúc sư lạnh lùng Cố Thâm và cô chủ tiệm hoa Lâm Hạ Vi sánh vai vượt qua sóng gió thương trường, minh oan cho gia đình, tỏa sáng từ Phố Cổ Ven Hồ, Thanh Khê, Paris, Kyoto tới Venice! Tròn mười năm ngày cưới bên hai thiên thần nhỏ Tiểu Vũ và Tiểu Lâm, họ trở lại đỉnh ngọn hải đăng mở hai bức thư hẹn mười năm — chứng minh rằng chỉ cần nắm chặt tay nhau, mọi cơn mưa rồi sẽ nở thành hoa!",
+        "en": "Original Healing Modern Romance (Complete 10 Volumes — 200 Chapters): From a blue umbrella and pressed white azalea in a storm seven years ago, reserved architect Gu Shen and warm florist Lin Xiawei walk hand in hand through corporate trials, clearing her family's name and shining from Lakeside Old Street and Qingxi to Paris, Kyoto, and Venice! Celebrating their tenth wedding anniversary alongside their two children Little Rain and Xiaolin, they return atop the coastal lighthouse to open their ten-year letters—proving that together, every rainstorm blooms into flowers!",
+        "zh": "原创现代治愈言情（全10卷·200章完结）：从七年前雨中青伞与白杜鹃书签结缘，冷峻建筑师顾深与温暖花店老板林夏薇携手跨过商海风波、洗雪冤屈，从云海老街与青溪一路闪耀巴黎、京都与威尼斯！结婚十周年之际，儿女双全的两人重返海边灯塔开启十年之信，证明只要紧握彼此的手，世间每一场雨终将开出繁花！",
+        "ja": "オリジナル癒やし現代ロマンス（全10巻・全200話完結）：七年前の青い傘と白いツツジから始まった顧深と林夏薇の物語。老街、青渓、パリ、京都、ヴェネツィアと世界へ羽ばたき、二人の子どもに恵まれた結婚十周年に灯台で十年の手紙を開く、心温まる愛の完結編！",
+        "ko": "오리지널 힐링 현대 로맨스 (전 10권 — 200화 완결): 7년 전 파란 우산과 흰 철쭉 책갈피로 이어진 고심과 임하미! 옛 거리와 청계, 파리, 교토, 베니스까지 함께 빛낸 두 사람이 두 아이와 함께 맞은 결혼 10주년에 등대에서 10년 편지를 열어보는 따뜻한 대단원!",
+        "es": "Romance moderno original (Completa, 10 volúmenes — 200 capítulos): Desde un paraguas azul y una azalea blanca bajo la lluvia hasta brillar en París, Kioto y Venecia, Gu Shen y Xiawei celebran diez años de matrimonio abriendo sus cartas en el faro.",
+        "fr": "Romance moderne originale (Complète, 10 tomes — 200 chapitres) : D’un parapluie bleu sous l’averse jusqu’à Paris, Kyoto et Venise, Gu Shen et Xiawei fêtent dix ans de mariage en ouvrant leurs lettres au sommet du phare, prouvant que chaque pluie fait éclore des fleurs.",
+        "de": "Originale moderne Romanze (Abgeschlossen, 10 Bände — 200 Kapitel): Von einem blauen Schirm im Regen bis nach Paris, Kyoto und Venedig – zum zehnten Hochzeitstag öffnen Gu Shen und Xiawei im Leuchtturm ihre Briefe voller ewiger Liebe.",
+        "pt": "Romance moderno original (Completa, 10 volumes — 200 capítulos): De um guarda-chuva azul sob a chuva até Paris, Kyoto e Veneza, Gu Shen e Xiawei celebram dez anos de casamento abrindo suas cartas no farol ao lado dos dois filhos.",
+        "id": "Romansa Modern Orisinal (Tamat, 10 Vol. — 200 Bab): Dari payung biru di bawah hujan hingga bersinar di Paris, Kyoto, dan Venesia, Gu Shen dan Xiawei merayakan sepuluh tahun pernikahan dengan membuka surat di puncak mercusuar!",
+        "tr": "Özgün Modern Romantik (Tam 10 Cilt — 200 Bölüm): Yağmur altındaki mavi şemsiyeden Paris, Kyoto ve Venedik’e uzanan aşk hikâyesinde Gu Shen ve Xiawei, onuncu evlilik yıldönümünde deniz fenerinde on yıllık mektuplarını açar!",
+        "ru": "Оригинальный современный роман (Полное издание, 10 томов — 200 глав): От синего зонта под ливнем до триумфов в Париже, Киото и Венеции — в десятую годовщину свадьбы Гу Шэнь и Сявэй открывают письма на маяке, доказывая, что каждый дождь расцветает цветами!",
+        "it": "Romance moderno originale (10 volumi — 200 capitoli, completa): Da un ombrello blu sotto la pioggia fino a Parigi, Kyoto e Venezia, Gu Shen e Xiawei festeggiano dieci anni di matrimonio aprendo le loro lettere in cima al faro!",
+        "hi": "मौलिक आधुनिक रोमांस (संपूर्ण 10 खंड — 200 अध्याय): बारिश में नीले छाते से शुरू होकर पेरिस, क्योटो और वेनिस तक चमकने वाले गु शेन और शियावेई विवाह की दसवीं वर्षगाँठ पर लाइटहाउस में दस साल पुराने पत्र खोलते हैं!"
+      }
     }
   ]
 }
