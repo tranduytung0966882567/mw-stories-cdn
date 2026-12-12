@@ -182,6 +182,51 @@
         "it": "Xianxia originale di forgiatura (10 volumi — 200 capitoli, completa): Da ragazzo senza radice spirituale nella Bottega N. 9 fino alla Trasformazione dell’Anima sulla Vetta Sole e Luna, Shen Ye sconfigge il Sovrano, riunisce i due regni e torna sorridendo a riaprire la sua bottega!",
         "hi": "मौलिक शियानशिया कल्पना (संपूर्ण 10 खंड — 200 अध्याय): शॉप नं. 9 के एक साधारण लड़के से सन-एंड-मून शिखर पर रूटलेस सोल ट्रांसफॉर्मेशन तक पहुँचकर शेन ये अत्याचारी सम्राट को समाप्त करता है, दोनों लोकों में हेवनली क्राफ्ट दाओ को पुनर्जीवित करता है और मुस्कुराते हुए अपनी छोटी दुकान लौट आता है!"
       }
+    },
+    {
+      "id": "nguoi_ve_ban_do_dao_bay_1",
+      "genre": "fantasy",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4279184198,
+      "gradientEnd": 4280187032,
+      "iconName": "explore",
+      "bookAssetPath": "assets/stories/books/nguoi_ve_ban_do_dao_bay_1.json.xz",
+      "chapterCount": 200,
+      "primaryLang": "vi",
+      "title": {
+        "vi": "Người Vẽ Bản Đồ Đảo Bay: Biên Niên Sử Cánh Buồm Gió (Tập 1–10 — Hoàn Thành)",
+        "en": "The Sky-Island Cartographer: Chronicles of the Wind Sails (Vol. 1–10 — Complete)",
+        "zh": "浮空岛绘图师：风帆编年史（全10卷·完结）",
+        "ja": "浮遊島の地図描き：風の帆クロニクル（全10巻・完結）",
+        "ko": "하늘섬 지도 제작자: 바람 돛 연대기 (전 10권 완결)",
+        "es": "El Cartógrafo de las Islas del Cielo: Crónicas de las Velas de Viento (Vol. 1–10 — Completa)",
+        "fr": "Le Cartographe des Îles Célestes : Chroniques des Voiles de Vent (Tomes 1–10 — Complète)",
+        "de": "Der Kartograph der Himmelsinseln: Chroniken der Windsegel (Band 1–10 — Abgeschlossen)",
+        "pt": "O Cartógrafo das Ilhas do Céu: Crônicas das Velas de Vento (Vol. 1–10 — Completa)",
+        "id": "Kartografer Pulau Langit: Kronik Layar Angin (Vol. 1–10 — Tamat)",
+        "tr": "Gök Adaları Haritacısı: Rüzgar Yelkenleri Günlükleri (Cilt 1–10 — Tamamlandı)",
+        "ru": "Картограф Небесных Островов: Хроники Ветряных Парусов (Том 1–10 — Завершено)",
+        "it": "Il Cartografo delle Isole del Cielo: Cronache delle Vele del Vento (Vol. 1–10 — Completa)",
+        "hi": "स्काई-आइलैंड कार्टोग्राफर: विंड सेल्स की गाथा (संपूर्ण 10 खंड)"
+      },
+      "author": {},
+      "summary": {
+        "vi": "Kỳ Ảo Phiêu Lưu nguyên bản (Trọn Bộ 10 Tập — 200 chương, Hoàn Thành): Từ cậu bé vẽ bản đồ đảo nhỏ mang Bút Lông Vũ Sao của cha, Lục Phong cùng Aria, Kael, Mina, bác Orin, Sera, Vane và Soren vượt qua Vực Bão Điện, Thành Phố Gương Trời, Biển Băng Bay, Đảo Đền Gió Cổ, Đảo Thủ Đô và Bầu Trời Thứ Hai! Hợp nhất bảy Mảnh Hải Đồ Khởi Nguyên cùng Tam Đại Cổ Ấn trên Đảo Vương Miện, hai thế hệ Người Vẽ Gió tung Đại Phong Ấn khóa chặt Hư Không Thực Phong vĩnh viễn, đưa ánh nắng bình minh chiếu rọi cả hai bầu trời và cùng Cánh Hải Âu Bạc căng buồm hướng về những chân trời mới!",
+        "en": "Original Sky-Fantasy Adventure (Complete 10 Volumes — 200 Chapters): From a small-island cartographer holding his father's Star-Quill, Lucian sails with Aria, Kael, Mina, Orin, Sera, Vane, and Soren across the Storm Abyss, Inverted Sky-Mirror Citadel, Drifting Ice-Sea, Ancient Wind-Temple, Capital Island, and the Second Sky! Uniting all Seven Primordial Sky-Charts and Three Ancient Wind-Seals atop the Crown Island, two generations of Wind-Painters weave the Grand Seal binding the Void-Devourer forever—bringing sunlight to both skies as the Silver Gull sets sail toward uncharted horizons!",
+        "zh": "原创奇幻冒险（全10卷·200章完结）：从怀揣父亲星羽笔的小岛绘图师出发，陆风与艾莉亚、凯尔、米娜、奥林、塞拉、维恩与索伦穿越雷暴深渊、镜天古都、极北浮冰海、古风神庙、首都岛与第二重天！集齐七块起源海图与三大古印，父子两代绘风师在王冠岛施展大封印永镇虚空蚀风，让阳光普照两重天空，银鸥号再度扬帆驶向未知新天际！",
+        "ja": "オリジナル空島ファンタジー（全10巻・全200話完結）：父の星羽ペンを継いだ地図描きの少年・陸風は、アリアや仲間たちと共に七枚の起源海図と三大古印を集め、王冠島で虚空蝕風を永遠に封印する！二つの空に朝日が降り注ぎ、銀鴎号は再び未知なる東の空へと船出する！",
+        "ko": "오리지널 판타지 모험 (전 10권 — 200화 완결): 아버지의 별깃털 붓을 이어받은 소년 지도 제작자 육풍은 아리아와 동료들과 일곱 기원 해도와 삼대 고인을 모아 왕관 섬에서 허공 식풍을 영원히 봉인한다! 두 하늘에 햇빛이 비추고 은갈매기호는 새로운 지평선으로 다시 돛을 올린다!",
+        "es": "Fantasía aérea original (Completa, 10 volúmenes — 200 capítulos): Con los Siete Mapas Primordiales y los Tres Sellos Antiguos, Lucian, Aria y sus aliados sellan para siempre al Devorador del Vacío en la Isla Corona, devolviendo el sol a ambos cielos antes de zarpar hacia nuevos horizontes.",
+        "fr": "Fantasy aérienne originale (Complète, 10 tomes — 200 chapitres) : Réunissant les Sept Cartes et les Trois Sceaux sur l’Île Couronne, Lucian, Aria et leurs alliés scellent le Dévoreur du Vide à jamais, rendent le soleil aux deux ciels et repartent vers des horizons inexplorés.",
+        "de": "Originale Himmels-Fantasy (Abgeschlossen, 10 Bände — 200 Kapitel): Mit allen Sieben Urkarten und Drei Siegeln bannen Lucian, Aria und ihre Gefährten den Leerenverschlinger auf der Kroneninsel für immer, vereinen beide Himmel im Sonnenlicht und segeln neuen Horizonten entgegen.",
+        "pt": "Fantasia aérea original (Completa, 10 volumes — 200 capítulos): Reunindo os Sete Mapas Primordiais e os Três Selos Antigos na Ilha Coroa, Lucian, Aria e seus aliados selam o Devorador do Vazio para sempre, devolvem o sol aos dois céus e zarpam rumo a horizontes inexplorados.",
+        "id": "Fantasi Langit Orisinal (Tamat, 10 Vol. — 200 Bab): Menyatukan Tujuh Peta Purba dan Tiga Segel Kuno di Pulau Mahkota, Lucian, Aria, dan sekutunya menyegel Pelahap Kehampaan selamanya, menyatukan kedua langit dalam sinar mentari, lalu berlayar menuju cakrawala baru!",
+        "tr": "Özgün Gök Fantastiği (Tam 10 Cilt — 200 Bölüm): Taç Adası’nda Yedi Kadim Harita ve Üç Eski Mührü birleştiren Lucian, Aria ve müttefikleri Hiçlik Yiyici’yi sonsuza dek mühürler, iki gökyüzüne güneşi geri getirir ve yeni ufuklara yelken açar!",
+        "ru": "Оригинальное небесное фэнтези (Полное издание, 10 томов — 200 глав): Объединив Семь Карт и Три Древние Печати на Острове Короны, Люциан, Ария и их друзья навечно запечатывают Пожирателя Пустоты, возвращают солнце обоим небесам и снова поднимают паруса к новым горизонтам!",
+        "it": "Fantasy celeste originale (10 volumi — 200 capitoli, completa): Riunendo le Sette Mappe e i Tre Sigilli sull’Isola Corona, Lucian, Aria e i loro compagni sigillano per sempre il Divoratore del Vuoto, riportano il sole sui due cieli e salpano verso nuovi orizzonti!",
+        "hi": "मौलिक स्काई-फैंटेसी एडवेंचर (संपूर्ण 10 खंड — 200 अध्याय): क्राउन आइलैंड पर सातों आदिम मानचित्रों और तीनों प्राचीन मुहरों को मिलाकर लूसियन, एरिया और उनके साथी वॉइड-डिवोरर को सदैव के लिए बंद कर देते हैं, दोनों आकाशों में सूर्योदय लाते हैं और नए क्षितिज की ओर पाल खोलते हैं!"
+      }
     }
   ]
 }
