@@ -272,6 +272,51 @@
         "it": "Romance moderno originale (10 volumi — 200 capitoli, completa): Da un ombrello blu sotto la pioggia fino a Parigi, Kyoto e Venezia, Gu Shen e Xiawei festeggiano dieci anni di matrimonio aprendo le loro lettere in cima al faro!",
         "hi": "मौलिक आधुनिक रोमांस (संपूर्ण 10 खंड — 200 अध्याय): बारिश में नीले छाते से शुरू होकर पेरिस, क्योटो और वेनिस तक चमकने वाले गु शेन और शियावेई विवाह की दसवीं वर्षगाँठ पर लाइटहाउस में दस साल पुराने पत्र खोलते हैं!"
       }
+    },
+    {
+      "id": "hai_trinh_vo_tan_1",
+      "genre": "adventure",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4278995566,
+      "gradientEnd": 4279080072,
+      "iconName": "explore",
+      "bookAssetPath": "assets/stories/books/hai_trinh_vo_tan_1.json.xz",
+      "chapterCount": 200,
+      "primaryLang": "vi",
+      "title": {
+        "vi": "Hải Trình Vô Tận: Chiếc La Bàn Chỉ Về Lục Địa Bị Lãng Quên (Tập 1–10 — Hoàn Thành)",
+        "en": "The Endless Voyage: Compass to the Forgotten Continent (Vol. 1–10 — Complete)",
+        "zh": "无尽航程：指向遗忘大陆的罗盘（全10卷·完结）",
+        "ja": "果てなき航海：忘れられた大陸を指す羅針盤（全10巻・完結）",
+        "ko": "끝없는 항해: 잊혀진 대륙을 가리키는 나침반 (전 10권 완결)",
+        "es": "La Travesía Infinita: La Brújula hacia el Continente Olvidado (Vol. 1–10 — Completa)",
+        "fr": "Le Voyage Infini : La Boussole du Continent Oublié (Tomes 1–10 — Complète)",
+        "de": "Die Endlose Reise: Kompass zum Vergessenen Kontinent (Band 1–10 — Abgeschlossen)",
+        "pt": "A Viagem Infinita: A Bússola para o Continente Esquecido (Vol. 1–10 — Completa)",
+        "id": "Pelayaran Tanpa Batas: Kompas Menuju Benua Terlupakan (Vol. 1–10 — Tamat)",
+        "tr": "Sonsuz Yolculuk: Unutulmuş Kıtayı Gösteren Pusula (Cilt 1–10 — Tamamlandı)",
+        "ru": "Бесконечное Плавание: Компас Забытого Континента (Том 1–10 — Завершено)",
+        "it": "Il Viaggio Infinito: La Bussola del Continente Dimenticato (Vol. 1–10 — Completa)",
+        "hi": "अनंत समुद्री यात्रा: भूले हुए महाद्वीप का कम्पास (संपूर्ण 10 खंड)"
+      },
+      "author": {},
+      "summary": {
+        "vi": "Thừa kế chiếc La Bàn Huyền Thạch không chỉ hướng Bắc, thợ đóng tàu trẻ Lâm Hải Phong cùng nhà khảo cổ Đoàn Nhã Kỳ, lão thuyền trưởng Bùi Trường Sơn và kỹ sư Đỗ Kiến Minh dong buồm trên tàu Hải Âu Đen băng qua bảy vùng biển huyền bí — từ Quần Đảo San Hô Đỏ, Thành Phố Nổi đến Biển Băng Trôi và Tam Giác Vòng Xoáy — để tìm lại người cha mất tích và bảo vệ Lục Địa Lạc Dương trước âm mưu của Công tước Hắc Triều.",
+        "en": "Inheriting a black-stone compass that refuses to point north, young shipwright Lam Hai Phong joins maritime archaeologist Doan Nha Ky, veteran captain Bui Truong Son, and steam engineer Do Kien Minh aboard the Black Petrel. Across seven mysterious seas—from the Red Coral Archipelago and Floating City to Drift Ice and the Seven-Tier Whirlpool—they race to find Hai Phong's missing father and protect the Forgotten Continent from the Black Tide Duke.",
+        "zh": "继承了一枚绝不指向北方的黑石罗盘，年轻造船师林海风与海洋考古学家段雅琪、老船长裴长山及蒸汽工程师杜建明乘黑海燕号扬帆远航，穿越红珊瑚群岛、浮城、浮冰海与七重漩涡，寻找失踪父亲并守护失落大陆。",
+        "ja": "北を指さない黒石の羅針盤を受け継いだ若き造船技師ラム・ハイ・フォンは、考古学者ニャー・キー、老船長ソン、技師キエン・ミンと共に黒海燕号で七つの秘海へ出航。失踪した父と忘れられた大陸を守る壮大な冒険が始まる。",
+        "ko": "북쪽을 가리키지 않는 흑석 나침반을 물려받은 젊은 조선공 람 하이 퐁은 고고학자 냐 키, 노련한 선장 손, 기관사 끼엔 민과 함께 블랙 페트럴호를 타고 붉은 산호 군도, 부유 도시, 유빙 해역을 넘어 잊혀진 대륙을 지키는 대항해에 나선다.",
+        "es": "Al heredar una brújula de piedra negra que nunca señala al norte, el joven constructor naval Lam Hai Phong zarpa en el Petrel Negro junto a Nha Ky, el capitán Son y el ingeniero Kien Minh por siete mares misteriosos para hallar a su padre y proteger el Continente Olvidado.",
+        "fr": "Héritier d’une boussole en pierre noire qui refuse le nord, le jeune charpentier de marine Lam Hai Phong embarque sur le Pétrel Noir avec Nha Ky, le capitaine Son et l’ingénieur Kien Minh à travers sept mers mystérieuses pour sauver le Continent Oublié.",
+        "de": "Mit einem schwarzen Kompass, der niemals nach Norden zeigt, segelt der junge Schiffbauer Lam Hai Phong an Bord der Schwarzen Sturmschwalbe mit Nha Ky, Kapitän Son und Ingenieur Kien Minh über sieben geheimnisvolle Meere, um seinen Vater zu finden und den Vergessenen Kontinent zu schützen.",
+        "pt": "Herdando uma bússola de pedra negra que se recusa a apontar para o norte, o jovem construtor naval Lam Hai Phong zarpa no Petrel Negro com Nha Ky, o capitão Son e o engenheiro Kien Minh por sete mares misteriosos para proteger o Continente Esquecido.",
+        "id": "Mewarisi kompas batu hitam yang tak pernah menunjuk utara, pembuat kapal muda Lam Hai Phong berlayar bersama Nha Ky, Kapten Son, dan insinyur Kien Minh melintasi tujuh lautan misterius demi menemukan ayahnya dan melindungi Benua Terlupakan.",
+        "tr": "Kuzeyi göstermeyen siyah taşlı bir pusulayı miras alan genç gemi yapımcısı Lam Hai Phong, Nha Ky, Kaptan Son ve mühendis Kien Minh ile yedi gizemli denizi aşarak kayıp babasını bulmak ve Unutulmuş Kıta’yı korumak için yelken açar.",
+        "ru": "Унаследовав компас из чёрного камня, не указывающий на север, молодой корабел Лам Хай Фонг отправляется на «Чёрном буревестнике» вместе с Ня Ки, капитаном Шоном и инженером Киен Минем через семь загадочных морей, чтобы найти отца и защитить Забытый Континент.",
+        "it": "Ereditata una bussola di pietra nera che rifiuta il nord, il giovane maestro d’ascia Lam Hai Phong salpa sulla Procellaria Nera con Nha Ky, il capitano Son e l’ingegnere Kien Minh attraverso sette mari misteriosi per proteggere il Continente Dimenticato.",
+        "hi": "उत्तर दिशा न दिखाने वाला रहस्यमयी काले पत्थर का कम्पास विरासत में मिलने के बाद, युवा जहाज निर्माता लाम हाई फोंग अपने साथियों संग सात रहस्यमयी समुद्रों को पार कर अपने लापता पिता और भूले हुए महाद्वीप की रक्षा के महाअभियान पर निकलते हैं।"
+      }
     }
   ]
 }
