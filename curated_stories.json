@@ -317,6 +317,51 @@
         "it": "Ereditata una bussola di pietra nera che rifiuta il nord, il giovane maestro d’ascia Lam Hai Phong salpa sulla Procellaria Nera con Nha Ky, il capitano Son e l’ingegnere Kien Minh attraverso sette mari misteriosi per proteggere il Continente Dimenticato.",
         "hi": "उत्तर दिशा न दिखाने वाला रहस्यमयी काले पत्थर का कम्पास विरासत में मिलने के बाद, युवा जहाज निर्माता लाम हाई फोंग अपने साथियों संग सात रहस्यमयी समुद्रों को पार कर अपने लापता पिता और भूले हुए महाद्वीप की रक्षा के महाअभियान पर निकलते हैं।"
       }
+    },
+    {
+      "id": "quan_tra_kinh_thanh_1",
+      "genre": "historical",
+      "sourceType": "curated",
+      "isVip": false,
+      "gradientStart": 4284094740,
+      "gradientEnd": 4288237858,
+      "iconName": "menu_book",
+      "bookAssetPath": "assets/stories/books/quan_tra_kinh_thanh_1.json.xz",
+      "chapterCount": 200,
+      "primaryLang": "vi",
+      "title": {
+        "en": "The Teahouse Beneath the Imperial Wall: Ten Years of Chang'an Dust (Vols 1–10 — Complete)",
+        "vi": "Quán Trà Dưới Chân Hoàng Thành: Mười Năm Gió Bụi Tràng An (Tập 1–10 — Hoàn Thành)",
+        "hi": "शाही दीवार के नीचे चायघर: चांगआन की धूल के दस वर्ष (खंड 1–10 — पूर्ण)",
+        "zh": "皇城脚下的茶馆：长安十年风尘录（第1至10卷 — 全本完结）",
+        "ja": "皇城の麓の茶館：長安十年風塵録（第1〜10巻・完結）",
+        "ko": "황성 아래 찻집: 장안 십 년 풍진록 (1~10권 완결)",
+        "es": "La Casa de Té Bajo la Muralla Imperial: Diez Años de Polvo en Chang'an (Vols. 1–10)",
+        "fr": "La Maison de Thé sous la Muraille Impériale : Dix Ans de Poussière à Chang'an (Tomes 1–10)",
+        "de": "Das Teehaus unter der Kaisermauer: Zehn Jahre Staub von Chang'an (Bände 1–10)",
+        "pt": "A Casa de Chá Sob a Muralha Imperial: Dez Anos de Poeira em Chang'an (Vols. 1–10)",
+        "id": "Kedai Teh di Bawah Tembok Kekaisaran: Sepuluh Tahun Debu Chang'an (Jilid 1–10)",
+        "tr": "İmparatorluk Duvarı Altındaki Çay Evi: Chang'an'ın On Yıllık Tozu (Cilt 1–10)",
+        "ru": "Чайная у императорской стены: Десять лет пыли Чанъаня (Тома 1–10)",
+        "it": "La Casa da Tè Sotto le Mura Imperiali: Dieci Anni di Polvere a Chang'an (Vol. 1–10)"
+      },
+      "author": {},
+      "summary": {
+        "en": "After a decade-old salt ledger scandal, former Hanlin scholar Lu Qinghe opens the Quiet Wind Teahouse beneath Chang'an's western wall. Joined by porcelain artisan Su Jinni and upright constable Shen Jingzhi, he uncovers secret ciphers hidden beneath celadon glazes across ten sweeping volumes of imperial intrigue, frontier defense, and enduring loyalty.",
+        "vi": "Sau vụ án sổ muối mười năm trước, cựu biên tu Hàn Lâm Viện Lục Thanh Hòa lui về mở Tĩnh Phong Trà Quán dưới chân tường thành phía Tây Tràng An. Đồng hành cùng nghệ nhân gốm sứ Tô Cẩm Nghi và bổ đầu Thẩm Kính Chi, chàng lần theo mật văn ẩn dưới đáy chén thanh hoa qua mười tập đầy mưu lược triều chính, giữ ải biên cương và tình người son sắt.",
+        "hi": "दस साल पुराने नमक बहीखाता कांड के बाद पूर्व विद्वान लू चिंगहे चांगआन की पश्चिमी दीवार के नीचे एक शांत चायघर खोलते हैं। चीनी मिट्टी कलाकार सू जिन्नी और ईमानदार कोतवाल शेन जिंगझी के साथ वे प्यालों के नीचे छिपे रहस्यों को दस खंडों में उजागर करते हैं।",
+        "zh": "十年前盐税旧案之后，前翰林编修陆清和在长安西城墙下开设静风茶馆。他与青花瓷匠苏锦仪、刑部捕头沈敬之携手，顺着瓷杯底部的隐秘铭文，历经十卷风云，揭开朝堂迷局、守护边关百姓与十年承诺。",
+        "ja": "十年前の塩税事件を経て、元翰林学士の陸清和は長安の西城壁の下に静風茶館を開く。青花磁器の職人・蘇錦儀や実直な捕頭・沈敬之と共に、茶碗の底に隠された暗号を追い、宮廷の陰謀と辺境防衛の十巻の物語を紡ぐ。",
+        "ko": "십 년 전 소금 장부 사건 이후 전 한림학사 육청화는 장안 서쪽 성벽 아래 정풍찻집을 연다. 도공 소금의와 형부 포두 심경지와 함께 청화 찻잔 바닥의 암호를 추적하며 조정의 음모와 변경 수호, 변치 않는 신의를 그려낸다.",
+        "es": "Tras un escándalo de impuestos sobre la sal, el exerudito Lu Qinghe abre la Casa de Té Viento Sereno bajo la muralla occidental de Chang'an. Junto a la artesana Su Jinni y el alguacil Shen Jingzhi, descifra mensajes ocultos bajo el esmalte celadón a lo largo de diez volúmenes históricos.",
+        "fr": "Après un scandale fiscal vieux de dix ans, l'ancien érudit Lu Qinghe ouvre la maison de thé Vent Calme sous la muraille ouest de Chang'an. Avec l'artisane Su Jinni et le prévôt Shen Jingzhi, il déchiffre des codes cachés sous des tasses en céladon au fil de dix volumes historiques.",
+        "de": "Nach einem zehn Jahre alten Salzsteuerskandal eröffnet der frühere Gelehrte Lu Qinghe das Teehaus Stiller Wind unter der Westmauer von Chang'an. Gemeinsam mit Porzellankünstlerin Su Jinni und Ermittler Shen Jingzhi entschlüsselt er verborgene Zeichen in zehn historischen Bänden.",
+        "pt": "Após um escândalo nos livros do sal de dez anos atrás, o ex-erudito Lu Qinghe abre a Casa de Chá Vento Sereno sob a muralha oeste de Chang'an. Ao lado da artesã Su Jinni e do oficial Shen Jingzhi, desvenda cifras ocultas sob taças de celadon em dez volumes históricos.",
+        "id": "Usai skandal buku pajak garam sepuluh tahun silam, mantan sarjana Lu Qinghe membuka Kedai Teh Angin Tenang di bawah tembok barat Chang'an. Bersama perajin porselen Su Jinni dan petugas Shen Jingzhi, ia menguak sandi tersembunyi di dasar cangkir celadon dalam sepuluh jilid sejarah.",
+        "tr": "On yıl önceki tuz vergisi skandalının ardından eski bilgin Lu Qinghe, Chang'an'ın batı surları altında Sakin Rüzgar Çay Evi'ni açar. Porselen ustası Su Jinni ve dürüst komiser Shen Jingzhi ile fincanların altındaki gizli şifreleri on cilt boyunca çözer.",
+        "ru": "После скандала с соляными книгами десятилетней давности бывший учёный Лу Цинхэ открывает чайную Тихого Ветра у западной стены Чанъаня. Вместе с мастером фарфора Су Цзиньи и честным приставом Шэнь Цзинчжи он раскрывает тайные шифры на дне чаш на протяжении десяти томов.",
+        "it": "Dopo uno scandalo fiscale sul sale vecchio di dieci anni, l'ex studioso Lu Qinghe apre la Casa da Tè Vento Quieto sotto le mura occidentali di Chang'an. Con l'artigiana Su Jinni e l'ufficiale Shen Jingzhi decifra codici nascosti sotto tazze celadon in dieci volumi storici."
+      }
     }
   ]
 }
